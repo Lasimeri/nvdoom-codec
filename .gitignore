@@ -1,0 +1,8 @@
+build/
+*.o
+*.ppm
+*.png
+*.wad
+*.WAD
+*.log
+*.tmp
